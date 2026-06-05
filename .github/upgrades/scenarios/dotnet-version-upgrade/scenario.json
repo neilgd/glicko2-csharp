@@ -3,10 +3,13 @@
   "operationId": "2095791f-55ba-4329-8e58-d7f756954ca2",
   "description": "Upgrade .NET projects to newer .NET versions",
   "startTime": "2026-06-05T13:40:55.946065Z",
-  "lastUpdateTime": "2026-06-05T13:44:08.5443408Z",
+  "lastUpdateTime": "2026-06-05T13:49:18.5424138Z",
   "properties": {
     "taskStates": {
-      "01-prerequisites": "InProgress"
+      "01-prerequisites": "Completed",
+      "02-sdk-conversion": "Completed",
+      "03-upgrade-tfm": "Completed",
+      "04-final-validation": "Completed"
     },
     "UpgradeTargetFramework": "net9.0"
   },

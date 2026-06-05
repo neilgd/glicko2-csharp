@@ -197,3 +197,5 @@ FakesAssemblies/
 
 # Project.json lock file
 project.lock.json
+
+.github

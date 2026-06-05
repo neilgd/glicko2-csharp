@@ -1,14 +1,14 @@
-# .NET Version Upgrade Progress
-
-## Overview
-
-Upgrading Glicko2 solution from .NET Framework 4.8 to .NET 9.0 using All-At-Once strategy. Single class library project with no dependencies, straightforward upgrade path.
+**Progress**: 2/3 tasks complete <progress value="67" max="100"></progress> 67%
+**Progress**: 3/4 tasks complete <progress value="75" max="100"></progress> 75%
+**Progress**: 2/4 tasks complete <progress value="50" max="100"></progress> 50%
+**Progress**: 2/4 tasks complete <progress value="50" max="100"></progress> 50%
+**Progress**: 1/4 tasks complete <progress value="25" max="100"></progress> 25%
 **Progress**: 0/4 tasks complete <progress value="0" max="100"></progress> 0%
 **Progress**: 0/4 tasks complete <progress value="0" max="100"></progress> 0%
 
-## Tasks
+- ✅ 01-prerequisites: Validate upgrade prerequisites ([Content](tasks/01-prerequisites/task.md), [Progress](tasks/01-prerequisites/progress-details.md))
 - 🔄 01-prerequisites: Validate upgrade prerequisites ([Content](tasks/01-prerequisites/task.md))
-- 🔲 01-prerequisites: Validate upgrade prerequisites
-- 🔲 02-sdk-conversion: Convert project to SDK-style format
-- 🔲 03-upgrade-tfm: Upgrade to .NET 9.0
+- ✅ 03-upgrade-tfm: Upgrade to .NET 9.0 ([Content](tasks/03-upgrade-tfm/task.md), [Progress](tasks/03-upgrade-tfm/progress-details.md))
+- ✅ 04-final-validation: Validate upgrade completion ([Content](tasks/04-final-validation/task.md), [Progress](tasks/04-final-validation/progress-details.md))
+- 🔄 04-final-validation: Validate upgrade completion ([Content](tasks/04-final-validation/task.md))
 - 🔲 04-final-validation: Validate upgrade completion
