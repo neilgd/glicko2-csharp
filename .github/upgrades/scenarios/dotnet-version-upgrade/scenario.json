@@ -1,0 +1,14 @@
+{
+  "scenarioId": "dotnet-version-upgrade",
+  "operationId": "2095791f-55ba-4329-8e58-d7f756954ca2",
+  "description": "Upgrade .NET projects to newer .NET versions",
+  "startTime": "2026-06-05T13:40:55.946065Z",
+  "lastUpdateTime": "2026-06-05T13:44:08.5443408Z",
+  "properties": {
+    "taskStates": {
+      "01-prerequisites": "InProgress"
+    },
+    "UpgradeTargetFramework": "net9.0"
+  },
+  "folderPath": ""
+}
